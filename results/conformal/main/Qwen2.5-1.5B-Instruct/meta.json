@@ -1,0 +1,33 @@
+{
+  "tag": "main",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "run_en": "full_p4",
+  "run_ja": "full_p4",
+  "restrict_items": null,
+  "exclude_shots": null,
+  "min_letter_mass": null,
+  "B": 1000,
+  "boots": [
+    "cluster",
+    "question"
+  ],
+  "seed": 0,
+  "alphas": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "e3_ns": [
+    25,
+    50,
+    100,
+    250,
+    500
+  ],
+  "e3_repeats": 200,
+  "n_pairs": 6797,
+  "n_japan_specific": 739,
+  "removed": {},
+  "seconds": 75.5,
+  "finished": "2026-12-07 12:46:46"
+}

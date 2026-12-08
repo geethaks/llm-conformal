@@ -1,0 +1,16 @@
+# Phase 2 final run: all questions (paired EN + JA parallel + JA Japan-specific), 4 cyclic permutations.
+run: full_p4
+seed: 0
+models:
+  - name: Qwen/Qwen2.5-1.5B-Instruct
+  - name: Qwen/Qwen2.5-3B-Instruct
+cap_per_subject: null       # no cap
+permutations: [0, 1, 2, 3]
+device: auto
+gpu_dtype: float16          # closer to fp32 than bf16 on real prompts, same speed
+token_budget: 4096
+max_batch: 16
+flush_every: 256
+templates: configs/prompts.yaml
+questions: data/processed/questions.parquet
+subjects: null

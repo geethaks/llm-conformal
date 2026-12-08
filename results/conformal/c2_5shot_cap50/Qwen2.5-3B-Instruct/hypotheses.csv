@@ -1,0 +1,6 @@
+hypothesis,estimate,ci,verdict
+H1 |cov(E1)-0.90| <= 0.02,0.8976383265856951,"[0.8858, 0.9035]",support
+H2 cov(E2)-cov(E1) < 0 (CI below 0 and estimate < -0.02),-0.006015519568151273,"[-0.0267, 0.0052]",contradiction
+H3 |cov(E4)-0.90| <= 0.02,0.8992375168690958,"[0.8902, 0.9043]",support
+H4 n* (smallest n with mean E3 coverage >= 0.89) <= 100,25.0,,support
+H5 temperature scaling does not fix the shift (E5 below E1 by > 0.02 or closes < 1/2 of the E2 gap),-0.012112010796221373,"E5-E1 [-0.0367, 0.0039]; share closed -1.013",support

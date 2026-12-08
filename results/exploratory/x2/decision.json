@@ -1,0 +1,6 @@
+{
+  "rule": "full analysis if |gap| shrinks by >= 0.01 in >= 5 of 8 analyses (LAC alpha 0.1, point)",
+  "n_analyses_passing": 3,
+  "n_analyses": 8,
+  "full_analysis": false
+}

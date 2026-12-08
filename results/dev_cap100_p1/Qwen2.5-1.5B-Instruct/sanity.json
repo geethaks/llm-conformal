@@ -1,0 +1,13 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "perms": [
+    0
+  ],
+  "n_items": 10650,
+  "n_scored": 10650,
+  "n_complete": 10650,
+  "chance": 0.25,
+  "flags": [],
+  "n_subject_lang_not_above_chance_p05": 11,
+  "n_subject_lang": 107
+}

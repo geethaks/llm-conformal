@@ -1,0 +1,17 @@
+# PREREG Section 6, C3: Qwen2.5-7B-Instruct, baseline prompts. fp16 weights (~15 GB) exceed GPU memory, so
+# layers beyond gpu_mem stay in CPU RAM and are moved to the GPU for each forward pass (accelerate).
+run: c3_7b
+models:
+  - name: Qwen/Qwen2.5-7B-Instruct
+    offload: {gpu_mem: 11GiB, cpu_mem: 9GiB}
+token_budget: 4096
+seed: 0
+cap_per_subject: null       # full run; pilots override with --cap and --run
+permutations: [0, 1, 2, 3]
+device: auto
+gpu_dtype: float16
+max_batch: 16
+flush_every: 256
+templates: configs/prompts.yaml
+questions: data/processed/questions.parquet
+subjects: null

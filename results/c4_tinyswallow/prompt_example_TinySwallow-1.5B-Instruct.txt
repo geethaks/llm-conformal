@@ -1,0 +1,30 @@
+[en]
+<|im_start|>system
+あなたは、Sakana AI株式会社が開発したTinySwallowです。小型ながら、誠実で優秀なアシスタントです。<|im_end|>
+<|im_start|>user
+The following is a multiple choice question. Answer with only the letter (A, B, C, or D) of the correct option.
+
+<question>
+A. <option 1>
+B. <option 2>
+C. <option 3>
+D. <option 4>
+Answer:<|im_end|>
+<|im_start|>assistant
+
+
+=====
+
+[ja]
+<|im_start|>system
+あなたは、Sakana AI株式会社が開発したTinySwallowです。小型ながら、誠実で優秀なアシスタントです。<|im_end|>
+<|im_start|>user
+次の多肢選択問題に答えてください。正しい選択肢の記号(A、B、C、D)のみを答えてください。
+
+<question>
+A. <option 1>
+B. <option 2>
+C. <option 3>
+D. <option 4>
+答え:<|im_end|>
+<|im_start|>assistant

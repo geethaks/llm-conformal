@@ -1,0 +1,63 @@
+jmmlu_subject,mmlu_subject,group,category,n_ja,n_en_test,jmmlu_licence,fold
+abstract_algebra,abstract_algebra,parallel,STEM,99,100,CC BY-SA 4.0,0
+anatomy,anatomy,parallel,other,132,135,CC BY-SA 4.0,0
+astronomy,astronomy,parallel,STEM,148,152,CC BY-SA 4.0,3
+business_ethics,business_ethics,parallel,other,86,100,CC BY-SA 4.0,3
+clinical_knowledge,clinical_knowledge,parallel,other,150,265,CC BY-SA 4.0,0
+college_biology,college_biology,parallel,STEM,143,144,CC BY-SA 4.0,3
+college_chemistry,college_chemistry,parallel,STEM,99,100,CC BY-SA 4.0,3
+college_computer_science,college_computer_science,parallel,STEM,99,100,CC BY-SA 4.0,2
+college_mathematics,college_mathematics,parallel,STEM,99,100,CC BY-SA 4.0,1
+college_medicine,college_medicine,parallel,other,150,173,CC BY-SA 4.0,3
+college_physics,college_physics,parallel,STEM,100,102,CC BY-SA 4.0,0
+computer_security,computer_security,parallel,STEM,99,100,CC BY-SA 4.0,0
+conceptual_physics,conceptual_physics,parallel,STEM,150,235,CC BY-SA 4.0,0
+econometrics,econometrics,parallel,social_sciences,113,114,CC BY-SA 4.0,0
+electrical_engineering,electrical_engineering,parallel,STEM,144,145,CC BY-SA 4.0,2
+elementary_mathematics,elementary_mathematics,parallel,STEM,150,378,CC BY-SA 4.0,0
+formal_logic,formal_logic,parallel,humanities,125,126,CC BY-SA 4.0,0
+global_facts,global_facts,parallel,other,97,100,CC BY-SA 4.0,1
+high_school_biology,high_school_biology,parallel,STEM,148,310,CC BY-SA 4.0,2
+high_school_chemistry,high_school_chemistry,parallel,STEM,149,203,CC BY-SA 4.0,1
+high_school_computer_science,high_school_computer_science,parallel,STEM,98,100,CC BY-SA 4.0,1
+high_school_european_history,high_school_european_history,parallel,humanities,150,165,CC BY-SA 4.0,0
+high_school_geography,high_school_geography,parallel,social_sciences,150,198,CC BY-SA 4.0,3
+,high_school_government_and_politics,english_only,social_sciences,0,193,,
+high_school_macroeconomics,high_school_macroeconomics,parallel,social_sciences,148,390,CC BY-SA 4.0,3
+high_school_mathematics,high_school_mathematics,parallel,STEM,150,270,CC BY-SA 4.0,2
+high_school_microeconomics,high_school_microeconomics,parallel,social_sciences,149,238,CC BY-SA 4.0,2
+high_school_physics,high_school_physics,parallel,STEM,150,151,CC BY-SA 4.0,3
+high_school_psychology,high_school_psychology,parallel,social_sciences,150,545,CC BY-SA 4.0,0
+high_school_statistics,high_school_statistics,parallel,STEM,150,216,CC BY-SA 4.0,1
+,high_school_us_history,english_only,humanities,0,204,,
+,high_school_world_history,english_only,humanities,0,237,,
+human_aging,human_aging,parallel,other,150,223,CC BY-SA 4.0,2
+human_sexuality,human_sexuality,parallel,social_sciences,130,131,CC BY-SA 4.0,1
+international_law,international_law,parallel,humanities,120,121,CC BY-SA 4.0,1
+japanese_civics,,japan_specific,japan_specific,150,0,CC BY-NC-ND 4.0,
+japanese_geography,,japan_specific,japan_specific,139,0,CC BY-NC-ND 4.0,
+japanese_history,,japan_specific,japan_specific,150,0,CC BY-SA 4.0,
+japanese_idiom,,japan_specific,japan_specific,150,0,CC BY-NC-ND 4.0,
+jurisprudence,jurisprudence,parallel,humanities,107,108,CC BY-SA 4.0,2
+logical_fallacies,logical_fallacies,parallel,humanities,150,163,CC BY-SA 4.0,3
+machine_learning,machine_learning,parallel,STEM,111,112,CC BY-SA 4.0,1
+management,management,parallel,other,102,103,CC BY-SA 4.0,1
+marketing,marketing,parallel,other,150,234,CC BY-SA 4.0,1
+medical_genetics,medical_genetics,parallel,other,99,100,CC BY-SA 4.0,2
+miscellaneous,miscellaneous,parallel,other,150,783,CC BY-SA 4.0,3
+moral_disputes,moral_disputes,parallel,humanities,148,346,CC BY-SA 4.0,3
+,moral_scenarios,english_only,humanities,0,895,,
+nutrition,nutrition,parallel,other,149,306,CC BY-SA 4.0,3
+philosophy,philosophy,parallel,humanities,150,311,CC BY-SA 4.0,1
+prehistory,prehistory,parallel,humanities,150,324,CC BY-SA 4.0,2
+professional_accounting,professional_accounting,parallel,other,150,282,CC BY-SA 4.0,1
+,professional_law,english_only,humanities,0,1534,,
+professional_medicine,professional_medicine,parallel,other,150,272,CC BY-SA 4.0,2
+professional_psychology,professional_psychology,parallel,social_sciences,150,612,CC BY-SA 4.0,1
+public_relations,public_relations,parallel,social_sciences,109,110,CC BY-SA 4.0,2
+security_studies,security_studies,parallel,social_sciences,150,245,CC BY-SA 4.0,2
+sociology,sociology,parallel,social_sciences,150,201,CC BY-SA 4.0,0
+,us_foreign_policy,english_only,social_sciences,0,100,,
+virology,virology,parallel,other,150,166,CC BY-SA 4.0,0
+world_history,,japan_specific,japan_specific,150,0,CC BY-SA 4.0,
+world_religions,world_religions,parallel,humanities,147,171,CC BY-SA 4.0,2

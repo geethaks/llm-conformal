@@ -1,0 +1,15 @@
+# Phase 2 development run: 1 model, cap 100 questions per subject, 1 permutation (identity).
+run: dev_cap100_p1
+seed: 0
+models:
+  - name: Qwen/Qwen2.5-1.5B-Instruct
+cap_per_subject: 100        # null = all questions
+permutations: [0]           # cyclic permutations of the options; final runs use [0, 1, 2, 3]
+device: auto                # auto | cuda | cpu
+gpu_dtype: float16          # fp16: same speed as bf16 on this GPU, ~5x closer to fp32 probabilities (NOTES Phase 2)
+token_budget: 4096          # max (batch size x longest prompt) tokens per forward pass
+max_batch: 16
+flush_every: 256            # cache rows written per part file
+templates: configs/prompts.yaml
+questions: data/processed/questions.parquet
+subjects: null              # optional list to restrict subjects (smoke tests)

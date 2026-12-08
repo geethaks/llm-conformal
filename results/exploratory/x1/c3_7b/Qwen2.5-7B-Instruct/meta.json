@@ -1,0 +1,10 @@
+{
+  "tag": "c3_7b",
+  "run_en": "c3_7b",
+  "run_ja": "c3_7b",
+  "model": "Qwen2.5-7B-Instruct",
+  "B": 1000,
+  "seed": 0,
+  "n_pairs": 6797,
+  "seconds": 75.3
+}

@@ -1,0 +1,10 @@
+{
+  "tag": "c2_5shot",
+  "run_en": "c2_5shot",
+  "run_ja": "c2_5shot",
+  "model": "Qwen2.5-1.5B-Instruct",
+  "B": 1000,
+  "seed": 0,
+  "n_pairs": 6542,
+  "seconds": 74.1
+}

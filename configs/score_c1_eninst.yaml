@@ -1,0 +1,19 @@
+# PREREG Section 6, C1: Japanese question and options inside the English template. Japanese items only;
+# the English side is the baseline run full_p4.
+run: c1_eninst
+models:
+  - name: Qwen/Qwen2.5-1.5B-Instruct
+  - name: Qwen/Qwen2.5-3B-Instruct
+template_for_lang: {ja: en}
+langs: [ja]
+token_budget: 4096
+seed: 0
+cap_per_subject: null       # full run; pilots override with --cap and --run
+permutations: [0, 1, 2, 3]
+device: auto
+gpu_dtype: float16
+max_batch: 16
+flush_every: 256
+templates: configs/prompts.yaml
+questions: data/processed/questions.parquet
+subjects: null

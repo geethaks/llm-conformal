@@ -1,0 +1,15 @@
+# PREREG Section 6, C4: Japanese-tuned model derived from Qwen2.5-1.5B-Instruct, baseline prompts.
+run: c4_tinyswallow
+models:
+  - name: SakanaAI/TinySwallow-1.5B-Instruct
+token_budget: 4096
+seed: 0
+cap_per_subject: null       # full run; pilots override with --cap and --run
+permutations: [0, 1, 2, 3]
+device: auto
+gpu_dtype: float16
+max_batch: 16
+flush_every: 256
+templates: configs/prompts.yaml
+questions: data/processed/questions.parquet
+subjects: null

@@ -1,0 +1,22 @@
+{
+  "model": "SakanaAI/TinySwallow-1.5B-Instruct",
+  "revision": "91e9fcc30f56d224aea84356c4d850cc4c5a3260",
+  "n_jobs_run": 57332,
+  "letter_token_ids": [
+    32,
+    33,
+    34,
+    35
+  ],
+  "seconds": 2655.4,
+  "sec_per_job": 0.0463,
+  "n_batches": 3731,
+  "mean_tokens": 173.67975999441848,
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "torch": "2.9.1+rocm7.2.1",
+  "transformers": "5.26.0",
+  "python": "3.12.0",
+  "finished": "2026-12-07 19:54:17",
+  "wall_s": 2671.7
+}

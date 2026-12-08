@@ -1,0 +1,51 @@
+run: c3_7b
+models:
+- name: Qwen/Qwen2.5-7B-Instruct
+  offload:
+    gpu_mem: 11GiB
+    cpu_mem: 9GiB
+token_budget: 4096
+seed: 0
+cap_per_subject: null
+permutations:
+- 0
+- 1
+- 2
+- 3
+device: auto
+gpu_dtype: float16
+max_batch: 16
+flush_every: 256
+templates: configs/prompts.yaml
+questions: data/processed/questions.parquet
+subjects: null
+templates_text:
+  en: 'The following is a multiple choice question. Answer with only the letter (A,
+    B, C, or D) of the correct option.
+
+
+    {question}
+
+    A. {A}
+
+    B. {B}
+
+    C. {C}
+
+    D. {D}
+
+    Answer:'
+  ja: '次の多肢選択問題に答えてください。正しい選択肢の記号(A、B、C、D)のみを答えてください。
+
+
+    {question}
+
+    A. {A}
+
+    B. {B}
+
+    C. {C}
+
+    D. {D}
+
+    答え:'

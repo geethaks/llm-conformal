@@ -1,0 +1,23 @@
+# Prompt templates (one per language). Kept deliberately simple.
+# The user message is wrapped with the model's own chat template (no custom system prompt, so the
+# model's default system prompt applies) and the generation prompt for the assistant turn is added.
+# The answer is read from the next-token logits of the four letters A/B/C/D (half-width ASCII
+# letters in both languages, so the same letter tokens are scored).
+en: |-
+  The following is a multiple choice question. Answer with only the letter (A, B, C, or D) of the correct option.
+
+  {question}
+  A. {A}
+  B. {B}
+  C. {C}
+  D. {D}
+  Answer:
+ja: |-
+  次の多肢選択問題に答えてください。正しい選択肢の記号(A、B、C、D)のみを答えてください。
+
+  {question}
+  A. {A}
+  B. {B}
+  C. {C}
+  D. {D}
+  答え:

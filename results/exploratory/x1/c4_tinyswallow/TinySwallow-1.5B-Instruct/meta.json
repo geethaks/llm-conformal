@@ -1,0 +1,10 @@
+{
+  "tag": "c4_tinyswallow",
+  "run_en": "c4_tinyswallow",
+  "run_ja": "c4_tinyswallow",
+  "model": "TinySwallow-1.5B-Instruct",
+  "B": 1000,
+  "seed": 0,
+  "n_pairs": 6797,
+  "seconds": 70.1
+}

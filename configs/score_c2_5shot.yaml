@@ -1,0 +1,18 @@
+# PREREG Section 6, C2: 5 in-language solved examples from the same subject as previous chat turns.
+# The example items (shots.csv) are excluded from evaluation.
+run: c2_5shot
+models:
+  - name: Qwen/Qwen2.5-1.5B-Instruct
+  - name: Qwen/Qwen2.5-3B-Instruct
+n_shots: 5
+token_budget: 8192
+seed: 0
+cap_per_subject: null       # full run; pilots override with --cap and --run
+permutations: [0, 1, 2, 3]
+device: auto
+gpu_dtype: float16
+max_batch: 16
+flush_every: 256
+templates: configs/prompts.yaml
+questions: data/processed/questions.parquet
+subjects: null

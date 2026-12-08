@@ -1,0 +1,17 @@
+# torch is NOT pinned here: install the build that matches your hardware first
+# (developed with torch 2.9.1+rocm7.2.1 on Windows; CPU builds also work, slowly).
+# Versions below are the ones used for development.
+transformers==5.26.0
+accelerate==1.16.0
+datasets==5.2.0
+huggingface_hub
+pyarrow==26.0.1
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+tqdm==4.70.1
+PyYAML==6.0.4
+psutil==7.2.2
+pytest==9.2.0

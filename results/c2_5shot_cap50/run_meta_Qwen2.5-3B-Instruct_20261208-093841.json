@@ -1,0 +1,12 @@
+{
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+  "n_jobs_run": 0,
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "torch": "2.9.1+rocm7.2.1",
+  "transformers": "5.26.0",
+  "python": "3.12.0",
+  "finished": "2026-12-08 09:38:41",
+  "wall_s": 0.4
+}

@@ -1,0 +1,10 @@
+{
+  "tag": "main",
+  "run_en": "full_p4",
+  "run_ja": "full_p4",
+  "model": "Qwen2.5-3B-Instruct",
+  "B": 1000,
+  "seed": 0,
+  "n_pairs": 6797,
+  "seconds": 78.2
+}

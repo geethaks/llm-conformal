@@ -1,0 +1,13 @@
+[ja]
+<|im_start|>system
+You are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>
+<|im_start|>user
+The following is a multiple choice question. Answer with only the letter (A, B, C, or D) of the correct option.
+
+<question>
+A. <option 1>
+B. <option 2>
+C. <option 3>
+D. <option 4>
+Answer:<|im_end|>
+<|im_start|>assistant

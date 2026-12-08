@@ -1,0 +1,12 @@
+# Phase 1 data configuration
+seed: 0
+n_folds: 4
+tokenizer: Qwen/Qwen2.5-1.5B-Instruct   # shared by Qwen2.5-1.5B/3B-Instruct; used for length stats only
+english_pool: test                      # MMLU split used (JMMLU translated items align to MMLU test)
+alignment:
+  answer_weight: 1.0                    # match gain = ascii-3gram content similarity + w * (+1 agree / -1 disagree)
+  skip_mmlu_cost: 0.5                   # cost per MMLU row skipped inside the aligned span
+  skip_jmmlu_cost: 1.0                  # cost per JMMLU row left unmatched
+  content_threshold: 0.30               # pair counts as "content-confirmed" if similarity >= this
+# Japan-specific JMMLU subjects (secondary analysis only, never in folds)
+japan_specific: [japanese_history, world_history, japanese_idiom, japanese_civics, japanese_geography]

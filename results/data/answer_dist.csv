@@ -1,0 +1,6 @@
+lang,group,subset,n_questions,n_subjects,p_A,p_B,p_C,p_D,tok_mean,tok_median,tok_p95,tok_max
+en,parallel,all,10879,51,0.225,0.249,0.254,0.272,75.4,59.0,172.0,994
+en,parallel,paired,6797,51,0.226,0.248,0.253,0.273,78.8,61.0,183.0,994
+ja,parallel,all,6797,51,0.226,0.248,0.253,0.273,106.6,84.0,238.0,1386
+ja,parallel,paired,6797,51,0.226,0.248,0.253,0.273,106.6,84.0,238.0,1386
+ja,japan_specific,all,739,5,0.235,0.261,0.252,0.252,57.2,55.0,79.0,153

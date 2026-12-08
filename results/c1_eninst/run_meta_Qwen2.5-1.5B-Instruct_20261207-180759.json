@@ -1,0 +1,22 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+  "n_jobs_run": 30144,
+  "letter_token_ids": [
+    32,
+    33,
+    34,
+    35
+  ],
+  "seconds": 1786.5,
+  "sec_per_job": 0.0593,
+  "n_batches": 1966,
+  "mean_tokens": 161.45514861995753,
+  "device": "cuda",
+  "dtype": "torch.float16",
+  "torch": "2.9.1+rocm7.2.1",
+  "transformers": "5.26.0",
+  "python": "3.12.0",
+  "finished": "2026-12-07 18:07:59",
+  "wall_s": 1806.0
+}

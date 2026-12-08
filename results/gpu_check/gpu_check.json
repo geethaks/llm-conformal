@@ -1,0 +1,83 @@
+{
+  "python": "3.12.0",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.9.1+rocm7.2.1",
+  "torch_hip": "7.2.53211-158bd99533",
+  "transformers": "5.26.0",
+  "cuda_available": true,
+  "device_name": "AMD Radeon(TM) 8050S Graphics",
+  "ram_total_gb": 27.65,
+  "ram_free_gb": 11.78,
+  "cpu_threads": 12,
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "prompt_tokens": 300,
+  "gpu_mem_free_gb": 14.22,
+  "gpu_mem_total_gb": 14.37,
+  "gpu_self_test": {
+    "ok": true,
+    "detail": "ok"
+  },
+  "auto_device": "cuda",
+  "bench": {
+    "cuda": {
+      "dtype": "torch.bfloat16",
+      "load_s": 77.72,
+      "runs": [
+        {
+          "batch": 1,
+          "warmup_s": 2.076,
+          "times_s": [
+            0.1017,
+            0.0979,
+            0.0973
+          ],
+          "median_s": 0.0979,
+          "per_sequence_s": 0.0979,
+          "finite": true
+        },
+        {
+          "batch": 8,
+          "warmup_s": 0.697,
+          "times_s": [
+            0.6343,
+            0.6205,
+            0.6136
+          ],
+          "median_s": 0.6205,
+          "per_sequence_s": 0.0776,
+          "finite": true
+        }
+      ]
+    },
+    "cpu": {
+      "dtype": "torch.float32",
+      "load_s": 4.19,
+      "runs": [
+        {
+          "batch": 1,
+          "warmup_s": 37.054,
+          "times_s": [
+            36.8853,
+            36.9794,
+            37.6042
+          ],
+          "median_s": 36.9794,
+          "per_sequence_s": 36.9794,
+          "finite": true
+        },
+        {
+          "batch": 8,
+          "warmup_s": 249.966,
+          "times_s": [
+            252.1108,
+            257.4558,
+            258.495
+          ],
+          "median_s": 257.4558,
+          "per_sequence_s": 32.182,
+          "finite": true
+        }
+      ]
+    }
+  }
+}

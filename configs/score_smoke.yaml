@@ -1,0 +1,16 @@
+# Smoke test (Phase 5): 1 model, 2 subjects from different folds, 20 questions per subject and language,
+# 4 cyclic permutations. Run by scripts/smoke_test.py; output in results/smoke/ (git-ignored).
+run: smoke
+seed: 0
+models:
+  - name: Qwen/Qwen2.5-1.5B-Instruct
+cap_per_subject: 20
+permutations: [0, 1, 2, 3]
+device: auto
+gpu_dtype: float16
+token_budget: 4096
+max_batch: 16
+flush_every: 256
+templates: configs/prompts.yaml
+questions: data/processed/questions.parquet
+subjects: [anatomy, marketing]   # folds 0 and 1

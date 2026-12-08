@@ -1,0 +1,49 @@
+run: full_p4
+seed: 0
+models:
+- name: Qwen/Qwen2.5-1.5B-Instruct
+- name: Qwen/Qwen2.5-3B-Instruct
+cap_per_subject: null
+permutations:
+- 0
+- 1
+- 2
+- 3
+device: auto
+gpu_dtype: float16
+token_budget: 4096
+max_batch: 16
+flush_every: 256
+templates: configs/prompts.yaml
+questions: data/processed/questions.parquet
+subjects: null
+templates_text:
+  en: 'The following is a multiple choice question. Answer with only the letter (A,
+    B, C, or D) of the correct option.
+
+
+    {question}
+
+    A. {A}
+
+    B. {B}
+
+    C. {C}
+
+    D. {D}
+
+    Answer:'
+  ja: '次の多肢選択問題に答えてください。正しい選択肢の記号(A、B、C、D)のみを答えてください。
+
+
+    {question}
+
+    A. {A}
+
+    B. {B}
+
+    C. {C}
+
+    D. {D}
+
+    答え:'

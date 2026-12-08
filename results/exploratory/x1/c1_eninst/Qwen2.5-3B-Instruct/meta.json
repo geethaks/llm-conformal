@@ -1,0 +1,10 @@
+{
+  "tag": "c1_eninst",
+  "run_en": "full_p4",
+  "run_ja": "c1_eninst",
+  "model": "Qwen2.5-3B-Instruct",
+  "B": 1000,
+  "seed": 0,
+  "n_pairs": 6797,
+  "seconds": 74.8
+}
